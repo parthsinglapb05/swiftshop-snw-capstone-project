@@ -10,16 +10,16 @@
 <body>
     <header>
         <div class="navbar">
-            <div class="nav-logo border">
+            <a href="index.html" class="nav-logo border">
                 <div class="logo"></div>
-            </div>
-            <div class="nav-address border">
+            </a>
+            <a href="Address.html" class="nav-address border">
                 <p class="add-first">Deliver to</p>
                 <div class="add-icon">
                     <i class="fa-solid fa-location-dot"></i>
-                    <p class="add-sec">India</p>
+                    <p class="add-sec">Address</p>
                 </div>
-            </div>
+            </a>
             <div class="nav-search">
                 <select class="search-select">
                     <option>All</option>
@@ -29,10 +29,10 @@
                     <i class="fa-solid fa-magnifying-glass"></i>
                 </div>
             </div>
-            <div class="nav-signin border">
+            <a href="signin.html" class="nav-signin border">
                 <p><span>Hello, Sign in</span></p>
                 <p class="nav-second">Account & Lists</p>
-            </div>
+            </a>
 
             <div class="nav-return border">
                 <p><span>Returns</span></p>
@@ -50,51 +50,51 @@
     <div class="shop-section">
         <div class="box1 box">
             <h2 class="xyz">Apparel</h2>
-            <img src="img1.png" alt="">
-            <p class="xyz text">See more</p>
+            <img id="img1" src="Images/Apparel.png">
+            <a href="product.html"><p class="xyz text">See more</p></a>
         </div>
         <div class="box2 box">
             <h2 class="xyz">Home Accessories</h2>
-            <img src="img2.png" alt="">
-            <p class="xyz text">See more</p>
+            <img id="img2" src="Images/Home Accessories.png">
+            <a href="product.html"><p class="xyz text">See more</p></a>
         </div>
         <div class="box3 box">
             <h2 class="xyz">Electronics</h2>
-            <img src="img3.jpg" alt="">
-            <p class="xyz text">See more</p>
+            <img id="img3" src="Images/Electronics.jpg">
+            <a href="product.html"><p class="xyz text">See more</p></a>
         </div>
         <div class="box4 box">
             <h2 class="xyz">Art & Collectibles</h2>
-            <img src="img4.png" alt="">
-            <p class="xyz text">See more</p>
+            <img id="img4" src="Images/Art & Collectibles.png">
+            <a href="product.html"><p class="xyz text">See more</p></a>
         </div>
     </div>
 
     <div class="shop-section">
         <div class="box1 box">
             <h2 class="xyz">Outdoor & Adventure</h2>
-            <img src="img5.png" alt="">
-            <p class="xyz text">See more</p>
+            <img id="img5" src="Images/Outdoor & Adventure.png">
+            <a href="product.html"><p class="xyz text">See more</p></a>
         </div>
         <div class="box2 box">
             <h2 class="xyz">Food & Drink</h2>
-            <img src="img6.png" alt="">
-            <p class="xyz text">See more</p>
+            <img id="img6" src="Images/Food & Drink.png">
+            <a href="product.html"><p class="xyz text">See more</p></a>
         </div>
         <div class="box3 box">
             <h2 class="xyz">Pet Supplies</h2>
-            <img src="img7.png" alt="">
-            <p class="xyz text">See more</p>
+            <img id="img7" src="Images/Pet Supplies.png">
+            <a href="product.html"><p class="xyz text">See more</p></a>
         </div>
         <div class="box4 box">
             <h2 class="xyz">Books & Media</h2>
-            <img src="img8.png" alt="">
-            <p class="xyz text">See more</p>
+            <img id="img8" src="Images/Books & Media.png">
+            <a href="product.html"><p class="xyz text">See more</p></a>
         </div>
     </div>
 
     <footer>
-        <div class="foot-panel1">
+        <div class="foot-panel1" onclick="backtotop()">
             Back to Top
         </div>
 
@@ -133,9 +133,9 @@
             </ul>
         </div>
 
-        <div class="foot-panel3">
+        <a href="index.html" class="foot-panel3">
             <div class="logo"></div>
-        </div>
+        </a>
 
         <div class="foot-panel4">
             <div class="pages">
@@ -148,5 +148,34 @@
             </div>
         </div>
     </footer>
+    <button id="themebtn" onclick="theme()">L/D</button>
+    <script>
+        function theme(){
+            document.documentElement.classList.toggle("dark");
+            if (document.documentElement.classList.contains("dark")){
+                document.getElementById("img1").src="Images/Apparel_dark.png";
+                document.getElementById("img2").src="Images/Home Accessories_dark.png";
+                document.getElementById("img3").src="Images/Electronics_dark.png";
+                document.getElementById("img4").src="Images/Art & Collectibles_dark.png";
+                document.getElementById("img5").src="Images/Outdoor & Adventure_dark.png";
+                document.getElementById("img6").src="Images/Food & Drink_dark.png";
+                document.getElementById("img7").src="Images/Pet Supplies_dark.jpeg";
+                document.getElementById("img8").src="Images/Books & Media _dark.png";
+            }
+            else{
+                document.getElementById("img1").src="Images/Apparel.png";
+                document.getElementById("img2").src="Images/Home Accessories.png";
+                document.getElementById("img3").src="Images/Electronics.jpg";
+                document.getElementById("img4").src="Images/Art & Collectibles.png";
+                document.getElementById("img5").src="Images/Outdoor & Adventure.png";
+                document.getElementById("img6").src="Images/Food & Drink.png";
+                document.getElementById("img7").src="Images/Pet Supplies.png";
+                document.getElementById("img8").src="Images/Books & Media.png";
+            }
+        }
+        function backtotop(){
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        }
+    </script>
 </body>
 </html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Address</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial;
+            background: #464239;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .card {
+            background: #E1DFD8;
+            padding: 20px;
+            width: 300px;
+            border-radius: 20px;
+        }
+
+        .card img{
+            height: 60px;
+            margin-left: 65px;
+        }
+
+        .card:hover{
+            box-shadow: 0 0 35px #AB9064;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin: 12px 0;
+            border-radius: 10px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: black;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 10px;
+        }
+        
+        #themebtn{
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+            position: fixed;
+            bottom: 50px;
+            right: 50px;
+            background-color: #E1DFD8;
+            color: #464239;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        #themebtn:hover{
+            box-shadow: 0 0 25px #AB9064;
+        }
+
+        .heading{
+            color: rgb(70, 66, 57);
+        }
+
+        .data{
+            color: rgb(132, 132, 120);
+        }
+
+        .dark #themebtn{
+            background-color: #1E2027;
+            color: #B9BDC6;
+        }
+        .dark #themebtn:hover{
+            box-shadow: 0 0 25px #546F9B;
+        }
+        .dark body{
+            background-color: #B9BDC6;
+        }
+        .dark .card{
+            background: #1E2027;
+        }
+        .dark .card:hover{
+            box-shadow: 0 0 35px #546F9B;
+        }
+        .dark button{
+            background: white;
+            color: black;
+        }
+        .dark .heading{
+            color: #B9BDC6;
+        }
+        .dark .data{
+            color: #7B7B87;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <img id="img1" src="Images/Logo_without_background.png" alt="">
+        <br>
+
+        <label class="heading">Country:</label>
+        <select class="data">
+            <option>India</option>
+            <option>USA</option>
+            <option>UK</option>
+        </select>
+
+        <label class="heading">Pin Code:</label>
+        <input class="data" id="pin" type="number" placeholder="Enter pin">
+
+        <button onclick="apply()" style="background-color: rgb(143, 119, 83);">Apply</button>
+    </div>
+    <button id="themebtn" onclick="theme()">L/D</button>
+    <script>
+        function theme(){
+            document.documentElement.classList.toggle("dark");
+            if (document.documentElement.classList.contains("dark")){
+                document.getElementById("img1").src= "Images/darktheme_logo_without_background.png";
+            }
+            else{
+                document.getElementById("img1").src= "Images/Logo_without_background.png";
+            }
+        }
+        function apply(){
+            let pin= document.getElementById("pin").value;
+            if(pin===""){
+                alert("Please Enter a PIN");
+                return;
+            }
+            location= "index.html";
+        }
+    </script>
+</body>
+</html>

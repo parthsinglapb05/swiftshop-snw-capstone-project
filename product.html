@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SwiftShop Products</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .shop-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 40px 20px;
+        }
+        .box {
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+        }
+        .box img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <a href="index.html" class="nav-logo border"><div class="logo"></div></a>
+            <a href="Address.html" class="nav-address border">
+                <p class="add-first">Deliver to</p>
+                <div class="add-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p class="add-sec">Address</p>
+                </div>
+            </a>
+            <div class="nav-search">
+                <select class="search-select"><option>All</option></select>
+                <input placeholder="Search SwiftShop" class="search-input">
+                <div class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            </div>
+            <a href="signin.html" class="nav-signin border">
+                <p><span>Hello, Sign in</span></p>
+                <p class="nav-second">Account & Lists</p>
+            </a>
+            <div class="nav-return border"><p><span>Returns</span></p><p class="nav-second">& Orders</p></div>
+            <div class="nav-cart border"><i class="fa-brands fa-opencart"></i>Cart</div>
+        </div>
+    </header>
+
+<div class="shop-section">
+    <div class="box"><h2>Product 1</h2><img src="Images/sample1.png"><p>Description here</p></div>
+    <div class="box"><h2>Product 2</h2><img src="Images/sample2.png"><p>Description here</p></div>
+    <div class="box"><h2>Product 3</h2><img src="Images/sample3.png"><p>Description here</p></div>
+    <div class="box"><h2>Product 4</h2><img src="Images/sample1.png"><p>Description here</p></div>
+    <div class="box"><h2>Product 5</h2><img src="Images/sample2.png"><p>Description here</p></div>
+    <div class="box"><h2>Product 6</h2><img src="Images/sample3.png"><p>Description here</p></div>
+    <div class="box"><h2>Product 7</h2><img src="Images/sample3.png"><p>Description here</p></div>
+    <div class="box"><h2>Product 8</h2><img src="Images/sample1.png"><p>Description here</p></div>
+    <div class="box"><h2>Product 9</h2><img src="Images/sample2.png"><p>Description here</p></div>
+    <div class="box"><h2>Product 10</h2><img src="Images/sample3.png"><p>Description here</p></div>
+    <div class="box"><h2>Product 11</h2><img src="Images/sample1.png"><p>Description here</p></div>
+    <div class="box"><h2>Product 12</h2><img src="Images/sample2.png"><p>Description here</p></div>
+    <div class="box"><h2>Product 13</h2><img src="Images/sample1.png"><p>Description here</p></div>
+    <div class="box"><h2>Product 14</h2><img src="Images/sample2.png"><p>Description here</p></div>
+    <div class="box"><h2>Product 15</h2><img src="Images/sample3.png"><p>Description here</p></div>
+</div>
+
+<footer>
+    <div class="foot-panel1" onclick="backtotop()">Back to Top</div>
+    <div class="foot-panel2">
+        <ul><p>Get to know us</p><a>Careers</a><a>About SwiftShop</a><a>Investor Relations</a><a>SwiftShop Devices</a><a>SwiftShop Science</a></ul>
+        <ul><p>Get to know us</p><a>Careers</a><a>About SwiftShop</a><a>Investor Relations</a><a>SwiftShop Devices</a><a>SwiftShop Science</a></ul>
+        <ul><p>Get to know us</p><a>Careers</a><a>About SwiftShop</a><a>Investor Relations</a><a>SwiftShop Devices</a><a>SwiftShop Science</a></ul>
+        <ul><p>Get to know us</p><a>Careers</a><a>About SwiftShop</a><a>Investor Relations</a><a>SwiftShop Devices</a><a>SwiftShop Science</a></ul>
+    </div>
+    <a href="index.html" class="foot-panel3"><div class="logo"></div></a>
+    <div class="foot-panel4"><div class="pages"><a>Conditions of Use</a><a>Privacy Notice</a><a>Your Adds Privacy Choices</a></div><div class="copyright">© 1996-2024, SwiftShop.com, Inc. or its affiliates</div></div>
+</footer>
+
+<button id="themebtn" onclick="theme()">L/D</button>
+
+<script>
+    function theme(){
+        document.documentElement.classList.toggle("dark");
+    }
+    function backtotop(){
+        window.scrollTo({top: 0, behavior: 'smooth'});
+    }
+</script>
+</body>
+</html>

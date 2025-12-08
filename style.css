@@ -2,7 +2,6 @@
     margin: 0;
     font-family: Arial;
     border: border-box;
-
 }
 
 .navbar{
@@ -21,8 +20,23 @@
     width: 125px;
 }
 
+.nav-address{
+    text-decoration: none;
+    color: inherit;
+}
+
+.nav-signin{
+    text-decoration: none;
+    color: inherit;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
 .logo{
-    background-image: url("Screenshot_2025-11-15_at_4.15.04_PM-removebg-preview.png");
+    background-image: url("Images/Logo_without_background.png");
     background-size: cover;
     height: 60px;
     width: 100%;
@@ -72,9 +86,14 @@
 }
 
 .search-input{
+    color: #848478;
     width: 100%;
     font-size: 1rem;
     border: none;
+}
+
+.search-input::placeholder{
+    color: #848478;
 }
 
 .search-icon{
@@ -111,35 +130,37 @@ span{
 }
 
 .hero-section{
-    background-image: url("Real-hero.png");
+    background-image: url("Images/Cover_page.png");
     height: 250px;
     background-size: cover;
 }
 
-.box{
-    border-radius: 10px;
-    margin-top: 25px;
-    margin-bottom: 25px;
-    height: 400px;
-    width: 23%;
+.box {
     background-color: #E1DFD8;
-    padding: 20px 0px 15px;
-}
-
-.shop-section{
-    display: flex;
-    justify-content: space-evenly;
-    background-color: #625148;
-}
-
-img{
-    width: 315px;
-    height: 315px;
-    margin-left: 16px;
     border-radius: 10px;
-    margin-top: 10px;
-    margin-bottom: 10px;
+    padding: 20px 15px;
+    text-align: center;
 }
+
+.box:hover {
+    box-shadow: 0 0 35px #AB9064;
+}
+
+.shop-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    background-color: #5a4d44;
+    padding: 20px;
+}
+
+.box img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
 
 .xyz{
     margin-left: 16px;
@@ -196,7 +217,7 @@ ul{
 }
 
 .logo{
-    background-image: url("Screenshot_2025-11-15_at_4.15.04_PM-removebg-preview.png");
+    background-image: url("Images/Logo_without_background.png");
     background-size: cover;
     height: 60px;
     width: 116px;
@@ -221,4 +242,118 @@ ul{
 header{
     position: sticky;
     top: 0;
+}
+
+#themebtn{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
+    background-color: #464239;
+    color: #E1DFD8;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#themebtn:hover{
+    box-shadow: 0 0 25px #AB9064;
+}
+
+.dark .navbar{
+    background-color: #1E2027;
+    color: #B9BDC6;
+}
+.dark .logo{
+    background-image: url("Images/darktheme_logo_without_background.png");
+    background-size: cover;
+    height: 60px;
+    width: 100%;
+}
+.dark .add-first{
+    color: #7B7B87;
+    font-size: 0.85rem;
+    margin-left: 23px;
+}
+.dark .add-sec{
+    color: #B9BDC6;
+    font-size: 1rem;
+    margin-left: 3px;
+}
+.dark .nav-search{
+    background-color: #546F9B;
+}
+.dark .search-select{
+    background-color: #7B7B87;
+}
+.dark .search-icon{
+    color: #1E2027;
+}
+.dark .nav-search:hover{
+    border: 2px solid #546F9B;
+}
+.dark .hero-section{
+    background-image: url("Images/dark_coverpage.png");
+    height: 250px;
+    background-size: cover;
+}
+.dark .box {
+    background-color: #1E2027;
+}
+.dark .shop-section {
+    background-color: #27262b;
+}
+.dark .xyz{
+    color: #7088AC;
+}
+.dark .box > p:hover{
+    color: #7B7B87;
+}
+.dark .foot-panel1{
+    background-color: #1E2027;
+    color: #B9BDC6;
+}
+.dark .foot-panel1:hover{
+    color: #7B7B87;
+}
+.dark .foot-panel2{
+    background-color: #383B41;
+    color: #B9BDC6;
+}
+.dark ul a{
+    color: #92959C;
+}
+.dark .foot-panel3{
+    background-color: #383B41;
+    color: #B9BDC6;
+    border-top: 0.5px solid #7B7B87;
+}
+.dark .logo{
+    background-image: url("Images/darktheme_logo_without_background.png");
+    background-size: cover;
+    height: 60px;
+    width: 116px;
+}
+.dark .foot-panel4{
+    background-color: #6D7174;
+    color: #B9BDC6;
+}
+.dark #themebtn{
+    background-color: #B9BDC6;
+    color: #1E2027;
+}
+.dark #themebtn:hover{
+    box-shadow: 0 0 25px #546F9B;
+}
+.dark .search-input{
+    background-color: black;
+    color: #7B7B87;
+}
+.dark .search-input::placeholder{
+    color: #7B7B87;
+}
+.dark .box:hover{
+    box-shadow: 0 0 25px #546F9B;
 }
